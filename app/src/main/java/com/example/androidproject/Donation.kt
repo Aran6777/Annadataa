@@ -14,7 +14,7 @@ data class Donation(
     val donorId: String = "",
     val timestamp: Long = 0,
 
- 
+ //1
     val ngoName: String = "",
     val ngoId: String = ""
 )
